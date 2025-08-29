@@ -12,7 +12,7 @@ export default function Hero() {
       <div className="container relative z-20 mx-auto flex h-full flex-col items-center justify-center px-4 text-center">
         <h1 className="font-headline text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
           <span className="block">Elevate Your Brand with</span>
-          <span className="block bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+          <span className="block bg-gradient-to-r from-[#942EB1] to-[#E741D9] bg-clip-text text-transparent">
             Digital Excellence
           </span>
         </h1>

@@ -7,7 +7,7 @@ export default function About() {
       <div className="container mx-auto px-4">
         <div className="grid gap-12 md:grid-cols-2 md:items-center">
           <div className="space-y-4 text-center md:text-left">
-            <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
+            <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl bg-gradient-to-r from-[#942EB1] to-[#E741D9] bg-clip-text text-transparent">
               About MarketVerse
             </h2>
             <p className="text-muted-foreground md:text-lg">

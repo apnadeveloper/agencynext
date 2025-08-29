@@ -35,7 +35,7 @@ export default function Team() {
     <section id="team" className="bg-secondary py-16 md:py-24">
       <div className="container mx-auto px-4">
         <div className="mb-12 space-y-4 text-center">
-          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
+          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl bg-gradient-to-r from-[#942EB1] to-[#E741D9] bg-clip-text text-transparent">
             Our Team
           </h2>
           <p className="mx-auto max-w-2xl text-lg text-muted-foreground">

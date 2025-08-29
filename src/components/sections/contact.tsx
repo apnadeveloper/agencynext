@@ -8,7 +8,7 @@ export default function Contact() {
       <div className="container mx-auto px-4">
         <div className="grid gap-12 md:grid-cols-2 md:items-start">
           <div className="space-y-4">
-            <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
+            <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl bg-gradient-to-r from-[#942EB1] to-[#E741D9] bg-clip-text text-transparent">
               Get In Touch
             </h2>
             <p className="text-muted-foreground md:text-lg">

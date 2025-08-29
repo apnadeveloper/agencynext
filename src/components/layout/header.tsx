@@ -21,24 +21,13 @@ export default function Header() {
   return (
     <header className="supports-[backdrop-filter]:bg-background/60 sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur">
       <div className="container flex h-14 items-center">
-        <div className="mr-4 hidden md:flex">
+        <div className="mr-auto hidden md:flex">
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <Mountain className="h-6 w-6 text-primary" />
             <span className="font-headline hidden font-bold sm:inline-block">
               MarketVerse
             </span>
           </Link>
-          <nav className="flex items-center space-x-6 text-sm font-medium">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className="transition-colors hover:text-primary"
-              >
-                {link.label}
-              </Link>
-            ))}
-          </nav>
         </div>
 
         <Sheet open={isSheetOpen} onOpenChange={setSheetOpen}>
@@ -66,7 +55,7 @@ export default function Header() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setSheetOpen(false)}
-                  className="transition-colors hover:text-primary"
+                  className="uppercase transition-colors hover:text-primary"
                 >
                   {link.label}
                 </Link>
@@ -74,15 +63,21 @@ export default function Header() {
             </div>
           </SheetContent>
         </Sheet>
-
-        <div className="flex flex-1 md:hidden">
-          <Link href="/" className="flex items-center space-x-2">
-            <Mountain className="h-6 w-6 text-primary" />
-            <span className="font-headline font-bold">MarketVerse</span>
-          </Link>
+        <div className="hidden flex-1 items-center justify-center space-x-6 md:flex">
+          <nav className="flex items-center space-x-6 text-sm font-medium">
+            {navLinks.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="uppercase transition-colors hover:text-primary"
+              >
+                {link.label}
+              </Link>
+            ))}
+          </nav>
         </div>
 
-        <div className="flex flex-1 items-center justify-end space-x-2">
+        <div className="flex flex-1 items-center justify-end space-x-2 md:flex-initial">
           <ThemeToggle />
         </div>
       </div>
