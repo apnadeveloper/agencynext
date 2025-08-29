@@ -3,23 +3,36 @@ import Link from "next/link";
 import { Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { ThemeToggle } from "../theme-toggle";
 
 const navLinks = [
   { href: "#home", label: "Home" },
-  { href: "#about", label: "About" },
   { href: "#services", label: "Services" },
   { href: "#portfolio", label: "Portfolio" },
+  { href: "#testimonials", label: "Testimonials" },
   { href: "#news", label: "Blog" },
   { href: "#contact", label: "Contact" },
 ];
 
 export default function Header() {
   const [isSheetOpen, setSheetOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 10);
+    };
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   return (
-    <header className="absolute top-0 z-50 w-full">
+    <header
+      className={`fixed top-0 z-50 w-full transition-all duration-300 ${
+        isScrolled ? "bg-[#0D0D2B]/80 backdrop-blur-sm shadow-lg" : "bg-transparent"
+      }`}
+    >
       <div className="container flex h-20 items-center text-white">
         <div className="mr-auto flex items-center">
           <Link href="/" className="mr-6 flex items-center space-x-2">
@@ -118,9 +131,10 @@ export default function Header() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="uppercase transition-colors hover:text-primary"
+                className="uppercase transition-colors hover:text-primary relative py-2 group"
               >
                 {link.label}
+                <span className="absolute bottom-0 left-0 w-full h-0.5 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300"></span>
               </Link>
             ))}
           </nav>
@@ -130,7 +144,7 @@ export default function Header() {
           <ThemeToggle />
           <Button
             variant="outline"
-            className="rounded-full bg-transparent text-white border-white hover:bg-white hover:text-primary px-6"
+            className="rounded-full bg-transparent text-white border-white hover:bg-white hover:text-primary px-6 transition-all duration-300"
           >
             Get Started
           </Button>

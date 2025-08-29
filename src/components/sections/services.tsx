@@ -67,11 +67,11 @@ export default function Services() {
           {services.map((service) => (
             <Card
               key={service.title}
-              className="text-center transition-shadow duration-300 hover:shadow-2xl rounded-xl group border-transparent hover:border-primary bg-card"
+              className="text-center transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 rounded-xl group border-transparent hover:border-primary bg-card"
             >
               <CardHeader className="items-center">
                 <div className="w-20 h-20 rounded-full flex items-center justify-center group-hover:bg-primary transition-colors bg-gradient-to-r from-[#F85353]/20 to-[#B51F4B]/20 group-hover:from-[#F85353] group-hover:to-[#B51F4B]">
-                  <service.icon className="h-10 w-10 text-primary group-hover:text-white" />
+                  <service.icon className="h-10 w-10 text-primary group-hover:text-white transition-colors" />
                 </div>
               </CardHeader>
               <CardContent className="space-y-2 text-white">

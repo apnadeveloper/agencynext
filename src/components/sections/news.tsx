@@ -38,16 +38,16 @@ export default function News() {
           {newsItems.map((item) => (
             <div
               key={item.title}
-              className="group rounded-xl overflow-hidden bg-card shadow-lg"
+              className="group rounded-xl overflow-hidden bg-card shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2"
             >
-              <div className="relative">
+              <div className="relative overflow-hidden">
                 <Image
                   src={item.image}
                   alt={item.title}
                   data-ai-hint={item.hint}
                   width={400}
                   height={300}
-                  className="w-full object-cover"
+                  className="w-full object-cover transition-transform duration-300 group-hover:scale-105"
                 />
                 <div className="absolute top-4 left-4 bg-white text-primary rounded-md px-3 py-2 text-center">
                   <p className="font-headline text-2xl font-bold">
@@ -64,16 +64,16 @@ export default function News() {
                 </h3>
                 <Link
                   href="#"
-                  className="font-semibold text-primary inline-flex items-center"
+                  className="font-semibold text-primary inline-flex items-center group/link"
                 >
-                  Read More <ArrowRight className="ml-2 w-4 h-4" />
+                  Read More <ArrowRight className="ml-2 w-4 h-4 transition-transform duration-300 group-hover/link:translate-x-1" />
                 </Link>
               </div>
             </div>
           ))}
         </div>
         <div className="text-center mt-12">
-            <Button size="lg" className="rounded-full bg-gradient-to-r from-[#F85353] to-[#B51F4B] px-8">View All</Button>
+            <Button size="lg" className="rounded-full bg-gradient-to-r from-[#F85353] to-[#B51F4B] px-8 transition-all duration-300 hover:shadow-[0_0_20px_#F85353]">View All</Button>
         </div>
       </div>
     </section>

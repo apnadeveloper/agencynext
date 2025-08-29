@@ -34,16 +34,18 @@ export default function Portfolio() {
         </div>
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {portfolioItems.map((item, index) => (
-            <Card key={index} className="group overflow-hidden rounded-xl shadow-lg bg-card">
+            <Card key={index} className="group overflow-hidden rounded-xl shadow-lg bg-card transition-all duration-300 hover:shadow-2xl hover:border-primary border-transparent border">
               <CardContent className="p-0">
-                <Image
-                  src={item.src}
-                  alt={item.alt}
-                  data-ai-hint={item.hint}
-                  width={600}
-                  height={400}
-                  className="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
-                />
+                 <div className="overflow-hidden">
+                  <Image
+                    src={item.src}
+                    alt={item.alt}
+                    data-ai-hint={item.hint}
+                    width={600}
+                    height={400}
+                    className="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
+                </div>
               </CardContent>
               <div className="p-6 text-white">
                 <h3 className="font-headline text-xl font-bold">{item.alt}</h3>
