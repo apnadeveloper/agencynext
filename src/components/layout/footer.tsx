@@ -36,12 +36,12 @@ const socialLinks = [
 
 export default function Footer() {
   return (
-    <footer className="bg-[#0D0D2B] text-white">
+    <footer className="bg-background text-foreground">
       <div className="container mx-auto px-4 pt-16 pb-8">
         <div className="rounded-lg bg-gradient-to-r from-[#F85353] to-[#B51F4B] p-8 md:p-12 mb-12">
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div>
-              <h3 className="font-headline text-2xl md:text-3xl font-bold">
+              <h3 className="font-headline text-2xl md:text-3xl font-bold text-white">
                 Sign up to our newsletter
               </h3>
             </div>
@@ -49,7 +49,7 @@ export default function Footer() {
               <Input
                 type="email"
                 placeholder="Your email address"
-                className="bg-white/20 border-white/50 placeholder:text-white/80 rounded-l-md rounded-r-none focus:ring-white/50"
+                className="bg-white/20 border-white/50 placeholder:text-white/80 rounded-l-md rounded-r-none focus:ring-white/50 text-white"
               />
               <Button
                 variant="default"
@@ -92,7 +92,7 @@ export default function Footer() {
 
               <span className="font-headline text-2xl font-bold">Agency</span>
             </Link>
-            <p className="text-gray-400 max-w-sm">
+            <p className="text-muted-foreground max-w-sm">
               We provide the most suitable and quality real estate tailored to
               your needs.
             </p>
@@ -101,7 +101,7 @@ export default function Footer() {
                 <Link
                   key={index}
                   href={href}
-                  className="bg-white/10 p-2 rounded-full hover:bg-primary transition-colors"
+                  className="bg-muted p-2 rounded-full hover:bg-primary text-foreground hover:text-primary-foreground transition-colors"
                 >
                   <Icon size={20} />
                 </Link>
@@ -119,7 +119,7 @@ export default function Footer() {
                   <li key={label}>
                     <Link
                       href={href}
-                      className="text-gray-400 hover:text-white"
+                      className="text-muted-foreground hover:text-foreground"
                     >
                       {label}
                     </Link>
@@ -129,7 +129,7 @@ export default function Footer() {
             </div>
           ))}
         </div>
-        <div className="mt-8 border-t border-white/10 pt-8 text-center text-gray-500">
+        <div className="mt-8 border-t border-border pt-8 text-center text-muted-foreground">
           <p>Copyright &copy; {new Date().getFullYear()} Agency.</p>
         </div>
       </div>

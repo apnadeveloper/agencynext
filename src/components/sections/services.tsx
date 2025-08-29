@@ -59,7 +59,7 @@ export default function Services() {
       <div className="container mx-auto px-4">
         <div className="mb-12 space-y-4 text-center">
           <p className="font-semibold text-primary gradient-text">OUR SERVICES</p>
-          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl text-white">
+          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
             All The Digital Services That Are Convenient For You
           </h2>
         </div>
@@ -74,7 +74,7 @@ export default function Services() {
                   <service.icon className="h-10 w-10 text-primary group-hover:text-white transition-colors" />
                 </div>
               </CardHeader>
-              <CardContent className="space-y-2 text-white">
+              <CardContent className="space-y-2">
                 <CardTitle className="font-headline text-xl">
                   {service.title}
                 </CardTitle>

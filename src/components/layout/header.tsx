@@ -30,10 +30,10 @@ export default function Header() {
   return (
     <header
       className={`fixed top-0 z-50 w-full transition-all duration-300 ${
-        isScrolled ? "bg-[#0D0D2B]/80 backdrop-blur-sm shadow-lg" : "bg-transparent"
+        isScrolled ? "bg-background/80 backdrop-blur-sm shadow-lg" : "bg-transparent"
       }`}
     >
-      <div className="container flex h-20 items-center text-white">
+      <div className="container flex h-20 items-center text-foreground">
         <div className="mr-auto flex items-center">
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <svg
@@ -144,7 +144,7 @@ export default function Header() {
           <ThemeToggle />
           <Button
             variant="outline"
-            className="rounded-full bg-transparent text-white border-white hover:bg-white hover:text-primary px-6 transition-all duration-300"
+            className="rounded-full bg-transparent border-foreground/20 hover:bg-primary hover:text-primary-foreground hover:border-primary px-6 transition-all duration-300"
           >
             Get Started
           </Button>

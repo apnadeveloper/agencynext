@@ -1,9 +1,9 @@
 import { Button } from "@/components/ui/button";
-import Image from "next/image";
+import { ContactIllustration } from "../illustrations/contact";
 
 export default function Contact() {
   return (
-    <section id="contact" className="py-16 md:py-24 text-black dark:text-white">
+    <section id="contact" className="py-16 md:py-24">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-4">
@@ -31,14 +31,7 @@ export default function Contact() {
             </ul>
           </div>
           <div className="relative">
-            <Image
-              src="https://picsum.photos/600/500"
-              alt="Customer support illustration"
-              data-ai-hint="woman working tablet"
-              width={600}
-              height={500}
-              className="rounded-lg"
-            />
+            <ContactIllustration className="w-full h-auto" />
           </div>
         </div>
       </div>

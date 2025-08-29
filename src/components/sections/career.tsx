@@ -1,5 +1,5 @@
 import { Briefcase, Lock } from "lucide-react";
-import Image from "next/image";
+import { CareerIllustration } from "../illustrations/career";
 
 export default function Career() {
   return (
@@ -7,16 +7,9 @@ export default function Career() {
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="relative">
-            <Image
-              src="https://picsum.photos/600/450"
-              alt="Team working on a project"
-              data-ai-hint="people working analytics"
-              width={600}
-              height={450}
-              className="rounded-lg"
-            />
+            <CareerIllustration className="w-full h-auto" />
           </div>
-          <div className="space-y-4 text-white">
+          <div className="space-y-4">
             <p className="font-semibold text-primary gradient-text">OUR CAREER</p>
             <h2 className="font-headline text-3xl md:text-4xl font-bold">
               Propel Your Career & Expand Your Knowledge at Any Level

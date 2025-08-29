@@ -7,24 +7,24 @@
     @apply scroll-smooth;
   }
   :root {
-    --background: 240 71% 10%;
-    --foreground: 210 20% 98%;
-    --card: 240 71% 12%;
-    --card-foreground: 210 20% 98%;
-    --popover: 240 71% 10%;
-    --popover-foreground: 210 20% 98%;
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
     --primary: 349 89% 59%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 220 13% 91%;
-    --secondary-foreground: 220 14% 46%;
-    --muted: 215 28% 17%;
-    --muted-foreground: 218 11% 65%;
-    --accent: 215 28% 17%;
-    --accent-foreground: 210 20% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 215.4 16.3% 46.9%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 215.4 16.3% 46.9%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 215 28% 17%;
-    --input: 215 28% 17%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
     --ring: 349 89% 59%;
   }
 
@@ -60,5 +60,24 @@
   }
   .gradient-text {
     @apply bg-gradient-to-r from-[#942EB1] to-[#E741D9] bg-clip-text text-transparent;
+  }
+}
+
+@layer components {
+  .floating {
+    animation: floating 6s ease-in-out infinite;
+  }
+  .floating-light {
+    animation: floating-light 6s ease-in-out infinite;
+  }
+  @keyframes floating {
+    0% { transform: translateY(0px) }
+    50% { transform: translateY(-20px) }
+    100% { transform: translateY(0px) }
+  }
+  @keyframes floating-light {
+    0% { transform: translateY(0px) }
+    50% { transform: translateY(-10px) }
+    100% { transform: translateY(0px) }
   }
 }

@@ -1,5 +1,5 @@
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import Image from "next/image";
+import { TestimonialsIllustration } from "../illustrations/testimonials";
 
 const stats = [
   { value: "42k", label: "Happy Clients" },
@@ -8,7 +8,7 @@ const stats = [
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="py-16 md:py-24 bg-transparent text-white">
+    <section id="testimonials" className="py-16 md:py-24 bg-transparent">
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8">
@@ -66,14 +66,7 @@ export default function Testimonials() {
             </div>
           </div>
           <div className="relative hidden lg:block">
-            <Image
-              src="https://picsum.photos/500/600"
-              alt="Business discussion"
-              data-ai-hint="business meeting illustration"
-              width={500}
-              height={600}
-              className="rounded-lg"
-            />
+            <TestimonialsIllustration className="w-full h-auto" />
           </div>
         </div>
       </div>

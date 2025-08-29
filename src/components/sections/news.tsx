@@ -30,7 +30,7 @@ export default function News() {
       <div className="container mx-auto px-4">
         <div className="mb-12 space-y-4 text-center">
           <p className="font-semibold text-primary gradient-text">OUR BLOG</p>
-          <h2 className="font-headline text-3xl font-bold sm:text-4xl text-white">
+          <h2 className="font-headline text-3xl font-bold sm:text-4xl">
             Our Latest News
           </h2>
         </div>
@@ -49,7 +49,7 @@ export default function News() {
                   height={300}
                   className="w-full object-cover transition-transform duration-300 group-hover:scale-105"
                 />
-                <div className="absolute top-4 left-4 bg-white text-primary rounded-md px-3 py-2 text-center">
+                <div className="absolute top-4 left-4 bg-background text-primary rounded-md px-3 py-2 text-center">
                   <p className="font-headline text-2xl font-bold">
                     {item.date.split(" ")[0]}
                   </p>
@@ -58,7 +58,7 @@ export default function News() {
                   </p>
                 </div>
               </div>
-              <div className="p-6 space-y-4 text-white">
+              <div className="p-6 space-y-4">
                 <h3 className="font-headline text-xl font-bold h-16">
                   {item.title}
                 </h3>
@@ -73,7 +73,7 @@ export default function News() {
           ))}
         </div>
         <div className="text-center mt-12">
-            <Button size="lg" className="rounded-full bg-gradient-to-r from-[#F85353] to-[#B51F4B] px-8 transition-all duration-300 hover:shadow-[0_0_20px_#F85353]">View All</Button>
+            <Button size="lg" className="rounded-full bg-gradient-to-r from-[#F85353] to-[#B51F4B] text-white px-8 transition-all duration-300 hover:shadow-[0_0_20px_#F85353]">View All</Button>
         </div>
       </div>
     </section>
