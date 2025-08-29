@@ -26,11 +26,11 @@ const newsItems = [
 
 export default function News() {
   return (
-    <section id="news" className="bg-gray-50 dark:bg-transparent py-16 md:py-24">
+    <section id="news" className="bg-transparent py-16 md:py-24">
       <div className="container mx-auto px-4">
         <div className="mb-12 space-y-4 text-center">
           <p className="font-semibold text-primary gradient-text">OUR BLOG</p>
-          <h2 className="font-headline text-3xl font-bold sm:text-4xl text-black dark:text-white">
+          <h2 className="font-headline text-3xl font-bold sm:text-4xl text-white">
             Our Latest News
           </h2>
         </div>
@@ -38,7 +38,7 @@ export default function News() {
           {newsItems.map((item) => (
             <div
               key={item.title}
-              className="group rounded-xl overflow-hidden bg-white dark:bg-card shadow-lg"
+              className="group rounded-xl overflow-hidden bg-card shadow-lg"
             >
               <div className="relative">
                 <Image
@@ -58,7 +58,7 @@ export default function News() {
                   </p>
                 </div>
               </div>
-              <div className="p-6 space-y-4 text-black dark:text-white">
+              <div className="p-6 space-y-4 text-white">
                 <h3 className="font-headline text-xl font-bold h-16">
                   {item.title}
                 </h3>

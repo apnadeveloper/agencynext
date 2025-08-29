@@ -1,4 +1,3 @@
-import { Card, CardContent } from "@/components/ui/card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import Image from "next/image";
 
@@ -9,7 +8,7 @@ const stats = [
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="py-16 md:py-24 bg-gray-50 dark:bg-transparent text-black dark:text-white">
+    <section id="testimonials" className="py-16 md:py-24 bg-transparent text-white">
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8">
@@ -36,11 +35,11 @@ export default function Testimonials() {
                 </div>
               ))}
             </div>
-            <div className="relative p-8 bg-amber-100/50 rounded-2xl">
+            <div className="relative p-8 bg-card rounded-2xl">
               <div className="absolute -top-5 left-1/2 -translate-x-1/2 bg-primary text-white rounded-full w-12 h-12 flex items-center justify-center font-serif text-3xl">
                 &ldquo;
               </div>
-              <p className="italic text-center text-gray-700">
+              <p className="italic text-center text-muted-foreground">
                 "We had a great experience with this agency. They were very
                 professional and helped us achieve our goals. I would highly
                 recommend them to anyone looking for a great team."
@@ -52,15 +51,15 @@ export default function Testimonials() {
                 </p>
               </div>
 
-              <Avatar className="w-12 h-12 absolute -left-6 top-1/2 -translate-y-1/2 border-4 border-white">
+              <Avatar className="w-12 h-12 absolute -left-6 top-1/2 -translate-y-1/2 border-4 border-background">
                 <AvatarImage src="https://picsum.photos/100/100?random=7" />
                 <AvatarFallback>TM</AvatarFallback>
               </Avatar>
-              <Avatar className="w-10 h-10 absolute -right-5 top-1/4 -translate-y-1/2 border-4 border-white">
+              <Avatar className="w-10 h-10 absolute -right-5 top-1/4 -translate-y-1/2 border-4 border-background">
                 <AvatarImage src="https://picsum.photos/100/100?random=8" />
                 <AvatarFallback>JS</AvatarFallback>
               </Avatar>
-              <Avatar className="w-8 h-8 absolute -bottom-4 left-1/4 -translate-x-1/2 border-4 border-white">
+              <Avatar className="w-8 h-8 absolute -bottom-4 left-1/4 -translate-x-1/2 border-4 border-background">
                 <AvatarImage src="https://picsum.photos/100/100?random=9" />
                 <AvatarFallback>EW</AvatarFallback>
               </Avatar>

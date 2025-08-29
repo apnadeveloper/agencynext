@@ -54,7 +54,7 @@ export default function Hero() {
         </div>
       </div>
       <div
-        className="absolute bottom-0 left-0 w-full h-20 bg-white dark:bg-[#0D0D2B]"
+        className="absolute bottom-0 left-0 w-full h-20 bg-[#0D0D2B]"
         style={{ clipPath: "polygon(0 100%, 100% 100%, 100% 0)" }}
       ></div>
     </section>

@@ -4,6 +4,7 @@ import { Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { useState } from "react";
+import { ThemeToggle } from "../theme-toggle";
 
 const navLinks = [
   { href: "#home", label: "Home" },
@@ -111,7 +112,7 @@ export default function Header() {
             </div>
           </SheetContent>
         </Sheet>
-        <div className="hidden flex-1 items-center justify-center space-x-6 md:flex">
+        <div className="hidden flex-1 items-center justify-center md:flex">
           <nav className="flex items-center space-x-6 text-sm font-medium">
             {navLinks.map((link) => (
               <Link
@@ -126,6 +127,7 @@ export default function Header() {
         </div>
 
         <div className="flex flex-1 items-center justify-end space-x-2 md:flex-initial">
+          <ThemeToggle />
           <Button
             variant="outline"
             className="rounded-full bg-transparent text-white border-white hover:bg-white hover:text-primary px-6"

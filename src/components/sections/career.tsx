@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export default function Career() {
   return (
-    <section className="py-16 md:py-24 bg-gray-50 dark:bg-transparent">
+    <section className="py-16 md:py-24 bg-transparent">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="relative">
@@ -16,7 +16,7 @@ export default function Career() {
               className="rounded-lg"
             />
           </div>
-          <div className="space-y-4 text-black dark:text-white">
+          <div className="space-y-4 text-white">
             <p className="font-semibold text-primary gradient-text">OUR CAREER</p>
             <h2 className="font-headline text-3xl md:text-4xl font-bold">
               Propel Your Career & Expand Your Knowledge at Any Level

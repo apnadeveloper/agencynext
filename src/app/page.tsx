@@ -12,11 +12,11 @@ import {ContactForm} from "@/components/sections/contact-form";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen flex-col bg-white dark:bg-[#0D0D2B]">
+    <div className="flex min-h-screen flex-col bg-[#0D0D2B]">
       <Header />
       <main className="flex-grow">
         <Hero />
-        <div className="bg-white dark:bg-transparent">
+        <div className="bg-transparent">
           <Services />
           <Career />
           <Partners />
@@ -29,7 +29,7 @@ export default function Home() {
               <div className="max-w-2xl mx-auto">
                 <div className="text-center mb-12">
                    <p className="font-semibold text-primary gradient-text">CONTACT US</p>
-                  <h2 className="font-headline text-3xl md:text-4xl font-bold text-black dark:text-white">Let's Thrive Together.</h2>
+                  <h2 className="font-headline text-3xl md:text-4xl font-bold text-white">Let's Thrive Together.</h2>
                   <p className="text-muted-foreground mt-4">We provide the most suitable and quality real estate tailored to your needs.</p>
                 </div>
                 <ContactForm />
