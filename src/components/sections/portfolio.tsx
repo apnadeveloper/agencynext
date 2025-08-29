@@ -4,52 +4,37 @@ import { Card, CardContent } from "@/components/ui/card";
 const portfolioItems = [
   {
     src: "https://picsum.photos/600/400?random=1",
-    alt: "Project 1",
-    hint: "corporate website",
+    alt: "The Brandnest Lifestyle",
+    hint: "mobile app ui",
+    category: "Branding",
   },
   {
     src: "https://picsum.photos/600/400?random=2",
-    alt: "Project 2",
-    hint: "ecommerce platform",
+    alt: "The Future of Adverts",
+    hint: "business card design",
+    category: "Marketing",
   },
   {
     src: "https://picsum.photos/600/400?random=3",
-    alt: "Project 3",
-    hint: "social media campaign",
-  },
-  {
-    src: "https://picsum.photos/600/400?random=4",
-    alt: "Project 4",
-    hint: "brand identity",
-  },
-  {
-    src: "https://picsum.photos/600/400?random=5",
-    alt: "Project 5",
-    hint: "mobile app",
-  },
-  {
-    src: "https://picsum.photos/600/400?random=6",
-    alt: "Project 6",
-    hint: "seo results",
+    alt: "The Future of Service",
+    hint: "business card design",
+    category: "Development",
   },
 ];
 
 export default function Portfolio() {
   return (
-    <section id="portfolio" className="bg-secondary py-16 md:py-24">
+    <section id="portfolio" className="bg-white dark:bg-transparent py-16 md:py-24">
       <div className="container mx-auto px-4">
         <div className="mb-12 space-y-4 text-center">
-          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl bg-gradient-to-r from-[#942EB1] to-[#E741D9] bg-clip-text text-transparent">
-            Our Portfolio
+          <p className="font-semibold text-primary gradient-text">OUR PORTFOLIO</p>
+          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl text-black dark:text-white">
+            Working With Over 500 Startups and Companies
           </h2>
-          <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
-            Check out some of our recent work and the results we&apos;ve
-            achieved for our clients.
-          </p>
         </div>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {portfolioItems.map((item, index) => (
-            <Card key={index} className="group overflow-hidden">
+            <Card key={index} className="group overflow-hidden rounded-xl shadow-lg bg-white dark:bg-card">
               <CardContent className="p-0">
                 <Image
                   src={item.src}
@@ -60,6 +45,10 @@ export default function Portfolio() {
                   className="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
                 />
               </CardContent>
+              <div className="p-6 text-black dark:text-white">
+                <h3 className="font-headline text-xl font-bold">{item.alt}</h3>
+                <p className="text-muted-foreground">{item.category}</p>
+              </div>
             </Card>
           ))}
         </div>

@@ -1,92 +1,82 @@
 import { Card, CardContent } from "@/components/ui/card";
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
-} from "@/components/ui/carousel";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import Image from "next/image";
 
-const testimonials = [
-  {
-    quote:
-      "Working with MarketVerse has been a game-changer for our business. Their team's expertise in digital marketing is unparalleled.",
-    name: "Jane Doe",
-    title: "CEO, Tech Solutions Inc.",
-    avatar: "https://picsum.photos/100/100?random=7",
-    fallback: "JD",
-  },
-  {
-    quote:
-      "The results speak for themselves. Our online presence and lead generation have skyrocketed since partnering with them.",
-    name: "John Smith",
-    title: "Founder, Creative Co.",
-    avatar: "https://picsum.photos/100/100?random=8",
-    fallback: "JS",
-  },
-  {
-    quote:
-      "A truly professional and dedicated team. They took the time to understand our brand and delivered exceptional results.",
-    name: "Emily White",
-    title: "Marketing Director, Lifestyle Brands",
-    avatar: "https://picsum.photos/100/100?random=9",
-    fallback: "EW",
-  },
+const stats = [
+  { value: "42k", label: "Happy Clients" },
+  { value: "5%", label: "Satisfaction Rate" },
 ];
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="py-16 md:py-24">
+    <section id="testimonials" className="py-16 md:py-24 bg-gray-50 dark:bg-transparent text-black dark:text-white">
       <div className="container mx-auto px-4">
-        <div className="mb-12 space-y-4 text-center">
-          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl bg-gradient-to-r from-[#942EB1] to-[#E741D9] bg-clip-text text-transparent">
-            What Our Clients Say
-          </h2>
-          <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
-            We&apos;re proud to have earned the trust of amazing clients.
-          </p>
-        </div>
-        <Carousel
-          opts={{
-            align: "start",
-            loop: true,
-          }}
-          className="mx-auto w-full max-w-4xl"
-        >
-          <CarouselContent>
-            {testimonials.map((testimonial, index) => (
-              <CarouselItem key={index} className="md:basis-1/2">
-                <div className="p-1">
-                  <Card>
-                    <CardContent className="flex flex-col items-center space-y-4 p-6 text-center">
-                      <p className="italic text-muted-foreground">
-                        &quot;{testimonial.quote}&quot;
-                      </p>
-                      <div className="flex items-center space-x-4">
-                        <Avatar>
-                          <AvatarImage
-                            src={testimonial.avatar}
-                            alt={testimonial.name}
-                          />
-                          <AvatarFallback>{testimonial.fallback}</AvatarFallback>
-                        </Avatar>
-                        <div>
-                          <p className="font-semibold">{testimonial.name}</p>
-                          <p className="text-sm text-muted-foreground">
-                            {testimonial.title}
-                          </p>
-                        </div>
-                      </div>
-                    </CardContent>
-                  </Card>
+        <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div className="space-y-8">
+            <div className="text-center lg:text-left">
+              <p className="font-semibold text-primary gradient-text">STATISTICS</p>
+              <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
+                We're Here To Do Better Business.
+              </h2>
+              <p className="mt-4 text-muted-foreground">
+                We provide the most suitable and quality real estate tailored
+                to your needs.
+              </p>
+            </div>
+            <div className="flex justify-center lg:justify-start space-x-8">
+              {stats.map((stat) => (
+                <div
+                  key={stat.label}
+                  className="text-center w-32 h-32 flex flex-col justify-center items-center rounded-full border-4 border-primary/20"
+                >
+                  <p className="font-headline text-3xl font-bold text-primary gradient-text">
+                    {stat.value}
+                  </p>
+                  <p className="text-sm text-muted-foreground">{stat.label}</p>
                 </div>
-              </CarouselItem>
-            ))}
-          </CarouselContent>
-          <CarouselPrevious />
-          <CarouselNext />
-        </Carousel>
+              ))}
+            </div>
+            <div className="relative p-8 bg-amber-100/50 rounded-2xl">
+              <div className="absolute -top-5 left-1/2 -translate-x-1/2 bg-primary text-white rounded-full w-12 h-12 flex items-center justify-center font-serif text-3xl">
+                &ldquo;
+              </div>
+              <p className="italic text-center text-gray-700">
+                "We had a great experience with this agency. They were very
+                professional and helped us achieve our goals. I would highly
+                recommend them to anyone looking for a great team."
+              </p>
+              <div className="mt-4 text-center">
+                <p className="font-bold">Thomas MaClean</p>
+                <p className="text-sm text-muted-foreground">
+                  CEO, The Brandnest
+                </p>
+              </div>
+
+              <Avatar className="w-12 h-12 absolute -left-6 top-1/2 -translate-y-1/2 border-4 border-white">
+                <AvatarImage src="https://picsum.photos/100/100?random=7" />
+                <AvatarFallback>TM</AvatarFallback>
+              </Avatar>
+              <Avatar className="w-10 h-10 absolute -right-5 top-1/4 -translate-y-1/2 border-4 border-white">
+                <AvatarImage src="https://picsum.photos/100/100?random=8" />
+                <AvatarFallback>JS</AvatarFallback>
+              </Avatar>
+              <Avatar className="w-8 h-8 absolute -bottom-4 left-1/4 -translate-x-1/2 border-4 border-white">
+                <AvatarImage src="https://picsum.photos/100/100?random=9" />
+                <AvatarFallback>EW</AvatarFallback>
+              </Avatar>
+            </div>
+          </div>
+          <div className="relative hidden lg:block">
+            <Image
+              src="https://picsum.photos/500/600"
+              alt="Business discussion"
+              data-ai-hint="business meeting illustration"
+              width={500}
+              height={600}
+              className="rounded-lg"
+            />
+          </div>
+        </div>
       </div>
     </section>
   );

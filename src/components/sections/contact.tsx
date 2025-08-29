@@ -1,55 +1,66 @@
-import { ContactForm } from "./contact-form";
-import { Linkedin, Twitter, Facebook, Instagram } from "lucide-react";
-import Link from "next/link";
+import { Button } from "@/components/ui/button";
+import Image from "next/image";
 
 export default function Contact() {
   return (
-    <section id="contact" className="py-16 md:py-24">
+    <section id="contact" className="py-16 md:py-24 text-black dark:text-white">
       <div className="container mx-auto px-4">
-        <div className="grid gap-12 md:grid-cols-2 md:items-start">
+        <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-4">
-            <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl bg-gradient-to-r from-[#942EB1] to-[#E741D9] bg-clip-text text-transparent">
-              Get In Touch
+             <p className="font-semibold text-primary gradient-text">WE PROVIDE</p>
+            <h2 className="font-headline text-3xl md:text-4xl font-bold">
+              We Provide Complete, End-to-End Business Solutions
             </h2>
-            <p className="text-muted-foreground md:text-lg">
-              Have a project in mind or want to learn more about our services?
-              We&apos;d love to hear from you.
+            <p className="text-muted-foreground">
+              We provide the most suitable and quality real estate tailored to
+              your needs.
             </p>
-            <div className="space-y-2 pt-4">
-              <p className="font-semibold">Follow us on social media:</p>
-              <div className="flex space-x-4">
-                <Link
-                  href="#"
-                  className="text-muted-foreground hover:text-primary"
-                >
-                  <Linkedin />
-                </Link>
-                <Link
-                  href="#"
-                  className="text-muted-foreground hover:text-primary"
-                >
-                  <Twitter />
-                </Link>
-                <Link
-                  href="#"
-                  className="text-muted-foreground hover:text-primary"
-                >
-                  <Facebook />
-                </Link>
-                <Link
-                  href="#"
-                  className="text-muted-foreground hover:text-primary"
-                >
-                  <Instagram />
-                </Link>
-              </div>
-            </div>
+            <ul className="space-y-2">
+              <li className="flex items-center">
+                <CheckIcon className="text-primary mr-2" />
+                <span>Market-leading design and strategy</span>
+              </li>
+              <li className="flex items-center">
+                <CheckIcon className="text-primary mr-2" />
+                <span>Next-level results, for business</span>
+              </li>
+              <li className="flex items-center">
+                <CheckIcon className="text-primary mr-2" />
+                <span>A design-oriented brand</span>
+              </li>
+            </ul>
           </div>
-          <div>
-            <ContactForm />
+          <div className="relative">
+            <Image
+              src="https://picsum.photos/600/500"
+              alt="Customer support illustration"
+              data-ai-hint="woman working tablet"
+              width={600}
+              height={500}
+              className="rounded-lg"
+            />
           </div>
         </div>
       </div>
     </section>
+  );
+}
+
+function CheckIcon(props: React.SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      {...props}
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <polyline points="20 6 9 17 4 12" />
+    </svg>
   );
 }
